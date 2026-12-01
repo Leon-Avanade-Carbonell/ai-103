@@ -1,6 +1,6 @@
 # Session history
 
-Seventy learning/progress-correction sessions recorded through 2026-11-27, matching the persisted summaries and [TOLEARN.md session count and latest ID](../TOLEARN.md#session-index). This is the sole full session index. Earlier stale counts and missing session-04 were reconciled; the 2026-10-29 repair added the already-existing session-01 to this index without new study or setup activity.
+Eighty-three learning/progress-correction sessions recorded through 2026-12-01, matching the persisted summaries and [TOLEARN.md session count and latest ID](../TOLEARN.md#session-index). This is the sole full session index. Earlier stale counts and missing session-04 were reconciled; the 2026-10-29 repair added the already-existing session-01 to this index without new study or setup activity.
 
 | Session ID | Date | Units / mode | Summary |
 | --- | --- | --- | --- |
@@ -74,6 +74,19 @@ Seventy learning/progress-correction sessions recorded through 2026-11-27, match
 | 2026-11-27-session-10 | 2026-11-27 | G04-U05 / lesson | [Summary](2026-11-27-session-10.md): U05 in-progress, Python implementation and independent mapping pending; quiz declined; mapping review 2026-11-30 subject to agreement; G04 4/6 and in-progress. |
 | 2026-11-27-session-11 | 2026-11-27 | G04-U05 / lesson | [Summary](2026-11-27-session-11.md): U05 in-progress, mapping and workflow application unverified; quiz declined; existing mapping review retained 2026-11-30 subject to agreement; G04 4/6 and in-progress. |
 | 2026-11-27-session-12 | 2026-11-27 | G04-U06 / lesson | [Summary](2026-11-27-session-12.md): U06 conceptually completed; integration unverified; quiz declined; reviews unchanged; G04 5/6 and in-progress. |
+| 2026-12-01-session-01 | 2026-12-01 | G05-U01 / lesson | [Summary](2026-12-01-session-01.md): introduction completed; quiz declined; no reviews changed; G05 1/6 and in-progress. |
+| 2026-12-01-session-02 | 2026-12-01 | G05-U02 / lesson | [Summary](2026-12-01-session-02.md): conceptual completion; quiz declined; workload-diagnosis review 2026-12-04 subject to agreement; G05 2/6 and in-progress. |
+| 2026-12-01-session-03 | 2026-12-01 | G05-U03 / lesson | [Summary](2026-12-01-session-03.md): introductory conceptual completion; quiz declined; response-rate and throughput review 2026-12-04 subject to agreement; G05 3/6 and in-progress. |
+| 2026-12-01-session-04 | 2026-12-01 | G05-U04 / lesson | [Summary](2026-12-01-session-04.md): conceptual completion; quiz declined; alert-selection transfer review 2026-12-04 subject to agreement; G05 4/6 and in-progress. |
+| 2026-12-01-session-05 | 2026-12-01 | G05-U05 / lesson | [Summary](2026-12-01-session-05.md): conceptual completion; quiz declined; instrumentation/export review 2026-12-04 subject to agreement; G05 5/6 and in-progress. |
+| 2026-12-01-session-06 | 2026-12-01 | G05-U06 / lesson | [Summary](2026-12-01-session-06.md): conceptual completion; quiz declined; dependency/comparison/guardrail review 2026-12-04 subject to agreement; G05 6/6 completed, TLDR pending notes work. |
+| 2026-12-01-session-07 | 2026-12-01 | G06-U01 / lesson | [Summary](2026-12-01-session-07.md): introduction completed, final diagnosis scaffolded; quiz declined; context-diagnostic transfer review 2026-12-04 subject to agreement; G06 1/6 in-progress. |
+| 2026-12-01-session-08 | 2026-12-01 | G06-U02 / lesson | [Summary](2026-12-01-session-08.md): conceptual completion, quiz declined; no reviews changed; G06 2/6 in-progress. |
+| 2026-12-01-session-09 | 2026-12-01 | G06-U03 / lesson | [Summary](2026-12-01-session-09.md): conceptual completion, payload distinction tutor-clarified; quiz declined; existing prompt-context review extended, G06 3/6 in-progress. |
+| 2026-12-01-session-10 | 2026-12-01 | G06-U04 / lesson | [Summary](2026-12-01-session-10.md): U04 in-progress, context recognition scaffolded and implementation pending; quiz declined; context review 2026-12-02 subject to agreement; G06 3/6 in-progress. |
+| 2026-12-01-session-11 | 2026-12-01 | G06-U05 / lesson | [Summary](2026-12-01-session-11.md): U05 in-progress, diagnostic details tutor-supplied and instrumentation pending; quiz declined; evidence-selection review 2026-12-04 subject to agreement; G06 3/6 in-progress. |
+| 2026-12-01-session-12 | 2026-12-01 | G06-U06 / lesson | [Summary](2026-12-01-session-12.md): conceptual completion; quiz declined; target and optimization review 2026-12-08 subject to agreement; G06 4/6 in-progress. |
+| 2026-12-01-session-13 | 2026-12-01 | G06-U04 / lesson | [Summary](2026-12-01-session-13.md): U04 in-progress; custom-span placement independent, propagation recognition scaffolded; quiz declined; existing context review retained, G06 4/6 in-progress. |
 
 Memory-agent creates summaries using [the session template](../../templates/session-summary.md). Name files `YYYY-MM-DD-session-NN.md`, using the next unused number for the actual session date. Update the same file when retrying a handoff with the same session ID.
 
